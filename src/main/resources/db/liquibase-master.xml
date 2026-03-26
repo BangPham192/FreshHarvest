@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd">
+<include file="changelog/20251226_add_users_table.xml"
+         relativeToChangelogFile="true"/>
+<include file="changelog/20251226_add_user_roles_table.xml"
+            relativeToChangelogFile="true"/>
+<include file="changelog/20251226_add_orders_table.xml"
+            relativeToChangelogFile="true"/>
+<include file="changelog/20251226_add_categories_table.xml"
+            relativeToChangelogFile="true"/>
+<include file="changelog/20251226_add_product_table.xml"
+            relativeToChangelogFile="true"/>
+<include file="changelog/20251226_add_order_items_table.xml"
+            relativeToChangelogFile="true"/>
+<include file="changelog/20251226_add_carts_table.xml"
+            relativeToChangelogFile="true"/>
+<include file="changelog/20251226_add_cart_items_table.xml"
+            relativeToChangelogFile="true"/>
+<include file="changelog/20251230_add_4_columns_into_product_table.xml"
+            relativeToChangelogFile="true"/>
+<include file="changelog/20260326_add_oauth2_fields_to_users_table.xml"
+            relativeToChangelogFile="true"/>
+</databaseChangeLog>

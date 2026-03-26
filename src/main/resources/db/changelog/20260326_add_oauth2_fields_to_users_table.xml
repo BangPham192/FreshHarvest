@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd">
+
+    <changeSet id="20260326_add_oauth2_fields_to_users_table" author="copilot">
+        <!-- Allow password to be null for OAuth2-only users -->
+        <modifyDataType tableName="users" columnName="password" newDataType="varchar(255)"/>
+        <dropNotNullConstraint tableName="users" columnName="password" columnDataType="varchar(255)"/>
+
+        <addColumn tableName="users">
+            <column name="provider" type="varchar(50)" defaultValue="local">
+                <constraints nullable="true"/>
+            </column>
+            <column name="provider_id" type="varchar(255)">
+                <constraints nullable="true"/>
+            </column>
+        </addColumn>
+    </changeSet>
+
+</databaseChangeLog>
+
